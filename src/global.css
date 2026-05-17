@@ -1,0 +1,137 @@
+ *{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #070b14;
+  color: white;
+  font-family: Arial;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 25px 60px;
+  background: rgba(255,255,255,0.05);
+}
+
+.navbar ul {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+.hero {
+  text-align: center;
+  padding: 120px 20px;
+}
+
+.hero h1 {
+  font-size: 60px;
+  margin-bottom: 20px;
+
+  background: linear-gradient(
+    to right,
+    #8b5cf6,
+    #3b82f6
+  );
+
+  -webkit-background-clip: text;
+  background-clip: text;
+
+  color: transparent;
+}
+
+.hero p {
+  color: #cbd5e1;
+  margin-bottom: 30px;
+}
+
+.hero button {
+  padding: 14px 30px;
+  border: none;
+  border-radius: 12px;
+
+  background: linear-gradient(
+    to right,
+    #8b5cf6,
+    #3b82f6
+  );
+
+  color: white;
+}
+
+.stats-section {
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 20px;
+
+  padding: 40px 60px;
+}
+
+.card {
+  background: rgba(255,255,255,0.05);
+
+  padding: 30px;
+
+  border-radius: 20px;
+
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.chart-card {
+  background: rgba(255,255,255,0.05);
+
+  margin: 40px 60px;
+
+  padding: 30px;
+
+  border-radius: 20px;
+}
+
+.chart-card h2 {
+  margin-bottom: 20px;
+}
+
+.ranking {
+  padding: 40px 60px;
+}
+
+.ranking-card {
+  background: rgba(255,255,255,0.05);
+
+  padding: 25px;
+
+  margin-bottom: 20px;
+
+  border-radius: 20px;
+
+  display: flex;
+
+  justify-content: space-between;
+}
+
+.prediction {
+  padding: 40px 60px 80px;
+}
+
+.prediction-card {
+
+  background: linear-gradient(
+    to right,
+    #8b5cf6,
+    #3b82f6
+  );
+
+  padding: 40px;
+
+  border-radius: 20px;
+}
